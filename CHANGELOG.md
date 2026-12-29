@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.15.0](https://github.com/gramuntell/ss-link/compare/v0.14.0...v0.15.0) (2026-12-29)
+
+
+### Features
+
+* **desktop:** add a high contrast theme ([#508](https://github.com/gramuntell/ss-link/issues/508)) ([dd4c2d7](https://github.com/gramuntell/ss-link/commit/dd4c2d769419643cb3a38bb4c33717c30023404a))
+* **desktop:** report errors and unusual situations anonymously ([#519](https://github.com/gramuntell/ss-link/issues/519)) ([15e692b](https://github.com/gramuntell/ss-link/commit/15e692b676e76f0faf483cbd1c520174ebeea287))
+* **gba:** keep the clock other emulators append to a save ([#529](https://github.com/gramuntell/ss-link/issues/529)) ([5d6c9ce](https://github.com/gramuntell/ss-link/commit/5d6c9cee439dd06f6d63c0c8042760eadbe1a90b))
+* **gba:** play Game Boy Advance games on one screen in development builds ([#524](https://github.com/gramuntell/ss-link/issues/524)) ([cf088ee](https://github.com/gramuntell/ss-link/commit/cf088eea8855b0e2a339ba24c04d591d96f874aa))
+* **gba:** run Game Boy Advance games in the tools and read their memory ([#520](https://github.com/gramuntell/ss-link/issues/520)) ([ff51612](https://github.com/gramuntell/ss-link/commit/ff51612b406c4d74ef45eaf878c9cca387721a4f))
+* **pokemon-gen5:** support Pokémon White in English ([#521](https://github.com/gramuntell/ss-link/issues/521)) ([f36f4e2](https://github.com/gramuntell/ss-link/commit/f36f4e21793b41fab1195252061337d1a9566aec))
+* **pokemon:** read Gen 3 Pokémon and share Gen 3 teams in rooms ([#525](https://github.com/gramuntell/ss-link/issues/525)) ([682dad3](https://github.com/gramuntell/ss-link/commit/682dad393fd3f2d950cb8e4a9d0e66f9aab70f1a))
+
 ## [0.14.0](https://github.com/SamuelFriasNieto/ss-link/compare/v0.13.0...v0.14.0) (2026-12-29)
 
 
